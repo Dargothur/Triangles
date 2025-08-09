@@ -1,0 +1,12 @@
+# CMake build folders
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+
+# VS Code config files
+.vscode/
+
+# OS-specific files
+Thumbs.db
+.DS_Store
